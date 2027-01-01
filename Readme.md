@@ -159,3 +159,7 @@ Summary statistics computed by `summarize_psd()` include `count`, `mean_px`, `d1
 - **Verify OpenCV install:** Run `python test.py` to print the installed `cv2` version and location..py  # Classical distance-transform + watershed baseline
 │   └── segment_yolo.py       # Fine-tuned YOLO instance segmentation inference
 └── best.pt                   # Initial model weights (see commit history)
+
+
+## Streamlit App
+- **Live Demo:** [Open Streamlit App](https://particleanalyzer.streamlit.app)
